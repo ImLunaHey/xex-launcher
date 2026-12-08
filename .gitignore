@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+native/build/
+native/xbox360/build/
+native/xbox360/package/
+native/xbox360/tools/*.exe
+XBOX360 SDK 21256.3.exe
+
+# Local audit reports and packaged builds
+/build/
+/xex-dashboard-*.zip
+/native/xbox360/package-xdk/
+/native/xbox360/Release_LTCG/

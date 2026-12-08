@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071019" />
+    <title>xex-dashboard</title>
+  </head>
+  <body>
+    <div id="app" class="dashboard" data-theme="halo">
+      <div class="ambient" aria-hidden="true">
+        <div class="ambient__wash"></div>
+        <div class="ambient__shape ambient__shape--one"></div>
+        <div class="ambient__shape ambient__shape--two"></div>
+        <div class="ambient__grain"></div>
+      </div>
+
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="xex-dashboard home">
+          <span class="brand__mark" aria-hidden="true"><i></i><i></i></span>
+          <span>xex-dashboard</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <button class="nav__item is-active" data-section="home">Home</button>
+          <button class="nav__item" data-section="games">Games</button>
+          <button class="nav__item" data-section="apps">Apps</button>
+          <button class="nav__item" data-section="settings">Settings</button>
+        </nav>
+
+        <div class="system-status">
+          <button class="icon-button" id="searchButton" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+          </button>
+          <div class="connection" title="Controller connected"><span></span></div>
+          <time id="clock">20:51</time>
+          <button class="avatar" aria-label="Open profile"><span>X</span></button>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="hero" aria-live="polite">
+          <div class="hero__copy">
+            <p class="eyebrow" id="heroEyebrow">Ready to play</p>
+            <h1 id="heroTitle">Halo 3</h1>
+            <p class="hero__description" id="heroDescription">Finish the fight. Return to the campaign or jump straight back into multiplayer.</p>
+            <div class="hero__actions">
+              <button class="play-button" id="playButton"><span class="button-glyph">A</span><span>Play</span></button>
+              <button class="glass-button" id="detailsButton" aria-label="More options">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"></circle><circle cx="12" cy="12" r="1.5"></circle><circle cx="19" cy="12" r="1.5"></circle></svg>
+              </button>
+            </div>
+            <div class="hero__meta" id="heroMeta">
+              <span>Last played today</span><i></i><span>Campaign · The Covenant</span>
+            </div>
+          </div>
+          <div class="hero__art" aria-hidden="true">
+            <div class="art-ring"></div>
+            <div class="art-horizon"></div>
+            <div class="art-number" id="artNumber">03</div>
+          </div>
+        </section>
+
+        <section class="library" aria-labelledby="railTitle">
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__kicker" id="sectionKicker">Jump back in</p>
+              <h2 id="railTitle">Recently played</h2>
+            </div>
+            <p class="section-heading__count"><span id="itemCount">8</span> items</p>
+          </div>
+          <div class="rail-wrap">
+            <div class="rail" id="gameRail" role="listbox" aria-label="Game and application library"></div>
+            <div class="rail-fade" aria-hidden="true"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="controls" aria-label="Controller shortcuts">
+        <div><span class="controller-button controller-button--a">A</span>Select</div>
+        <div><span class="controller-button controller-button--b">B</span>Back</div>
+        <div><span class="controller-button controller-button--x">X</span>Options</div>
+        <div><span class="controller-button controller-button--y">Y</span>Search</div>
+        <div class="controls__hint">Use <kbd>←</kbd><kbd>→</kbd> or a controller</div>
+      </footer>
+
+      <aside class="panel" id="sidePanel" aria-hidden="true" aria-label="Quick panel">
+        <div class="panel__header">
+          <div>
+            <p class="eyebrow" id="panelEyebrow">Quick settings</p>
+            <h2 id="panelTitle">Dashboard</h2>
+          </div>
+          <button class="icon-button panel__close" id="panelClose" aria-label="Close panel">×</button>
+        </div>
+        <div id="panelContent" class="panel__content"></div>
+      </aside>
+
+      <div class="toast" id="toast" role="status" aria-live="polite">
+        <span class="toast__icon">✓</span>
+        <div><strong id="toastTitle">Ready</strong><span id="toastMessage">Dashboard loaded</span></div>
+      </div>
+
+      <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+        <div class="search-box">
+          <span class="search-box__glyph">Y</span>
+          <input id="searchInput" type="search" placeholder="Search games and apps" autocomplete="off" />
+          <span class="search-box__esc">ESC to close</span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
