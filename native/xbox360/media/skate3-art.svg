@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#ecebe6"/>
+  <path d="M590 -40 L1000 -40 L1000 580 L318 580Z" fill="#e43f39"/>
+  <path d="M-60 390 L1000 80" stroke="#171717" stroke-width="10"/><path d="M-60 420 L1000 110" stroke="#171717" stroke-width="4"/>
+  <circle cx="692" cy="168" r="116" fill="none" stroke="#fff" stroke-width="2" opacity=".34"/>
+  <text x="66" y="181" fill="#171717" font-family="Arial,sans-serif" font-size="32" font-weight="800" letter-spacing="12">SKATE</text>
+  <text x="700" y="456" fill="#171717" fill-opacity=".74" font-family="Arial,sans-serif" font-size="205" font-weight="800">3</text>
+  <rect x="68" y="217" width="78" height="5" fill="#171717"/>
+</svg>

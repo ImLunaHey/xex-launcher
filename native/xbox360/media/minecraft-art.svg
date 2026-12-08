@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="300" fill="#62b7e4"/><rect y="300" width="960" height="102" fill="#64a34b"/><rect y="402" width="960" height="138" fill="#5b3d28"/>
+  <g fill="#fff" opacity=".72"><rect x="110" y="92" width="88" height="28"/><rect x="136" y="68" width="80" height="26"/><rect x="310" y="142" width="116" height="30"/><rect x="335" y="118" width="56" height="26"/></g>
+  <path d="M0 355H118V310H228V344H354V286H468V330H610V302H736V351H960V402H0Z" fill="#4d873a" opacity=".75"/>
+  <text x="66" y="191" fill="#fff" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="9">MINECRAFT</text>
+  <text x="710" y="446" fill="#fff" fill-opacity=".75" font-family="Arial,sans-serif" font-size="190" font-weight="800">+</text>
+  <rect x="68" y="225" width="86" height="5" fill="#d8ffb7"/>
+</svg>

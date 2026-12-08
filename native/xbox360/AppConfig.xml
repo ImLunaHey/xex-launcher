@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xex>
+  <format>
+    <compressed/>
+  </format>
+  <mediatypes>
+    <harddisk/>
+    <usbmass/>
+    <mu/>
+    <network/>
+    <ram/>
+  </mediatypes>
+  <gameregion system=""/>
+  <version major="0" minor="1" build="0" qfe="0"/>
+  <titleid id="0xFFFE07D1"/>
+  <privilege id="0"/>
+</xex>

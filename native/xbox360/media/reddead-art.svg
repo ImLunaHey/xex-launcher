@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f76b42"/><stop offset=".58" stop-color="#9d2930"/><stop offset="1" stop-color="#241018"/></linearGradient></defs>
+  <rect width="960" height="540" fill="url(#sky)"/><circle cx="735" cy="115" r="58" fill="#ffc17b" opacity=".8"/>
+  <path d="M0 408 Q175 305 372 399 Q540 470 706 343 Q829 251 960 331V540H0Z" fill="#170b10"/>
+  <path d="M0 447 Q190 364 390 428 Q567 486 746 382 Q848 319 960 367" fill="none" stroke="#ff9c68" stroke-width="2" opacity=".3"/>
+  <text x="66" y="180" fill="#fff4e9" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="10">RED DEAD</text>
+  <text x="707" y="451" fill="#ffba88" fill-opacity=".66" font-family="Arial,sans-serif" font-size="194" font-weight="800">R</text>
+  <rect x="68" y="216" width="88" height="5" fill="#ffae76"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs><radialGradient id="bg" cx="70%" cy="42%" r="72%"><stop stop-color="#7b59b8"/><stop offset=".55" stop-color="#2b2146"/><stop offset="1" stop-color="#110f1b"/></radialGradient></defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g fill="none" stroke="#dfd0ff"><circle cx="738" cy="245" r="70" stroke-width="2" opacity=".42"/><circle cx="738" cy="245" r="127" stroke-width="28" opacity=".10"/><circle cx="738" cy="245" r="190" stroke-width="2" opacity=".12"/></g>
+  <path d="M548 -40L460 580" stroke="#fff" opacity=".08"/>
+  <text x="66" y="180" fill="#faf6ff" font-family="Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="11">SYSTEM</text>
+  <text x="705" y="448" fill="#e0d0ff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="198" font-weight="800">i</text>
+  <rect x="68" y="216" width="88" height="5" fill="#c3a7ff"/>
+</svg>

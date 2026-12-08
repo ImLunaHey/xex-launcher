@@ -1,0 +1,17 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "xex-dashboard", "xex-dashboard.vcxproj", "{156FB94C-F13E-4BB5-BB44-6F45EB76FAE9}"
+EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "xex-dashboard-runtime", "runtime\xex-dashboard-runtime.vcxproj", "{B7DA6DC2-A1E4-4459-BD45-38F98A7A102C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release_LTCG|Xbox 360 = Release_LTCG|Xbox 360
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{156FB94C-F13E-4BB5-BB44-6F45EB76FAE9}.Release_LTCG|Xbox 360.ActiveCfg = Release_LTCG|Xbox 360
+		{156FB94C-F13E-4BB5-BB44-6F45EB76FAE9}.Release_LTCG|Xbox 360.Build.0 = Release_LTCG|Xbox 360
+		{B7DA6DC2-A1E4-4459-BD45-38F98A7A102C}.Release_LTCG|Xbox 360.ActiveCfg = Release_LTCG|Xbox 360
+		{B7DA6DC2-A1E4-4459-BD45-38F98A7A102C}.Release_LTCG|Xbox 360.Build.0 = Release_LTCG|Xbox 360
+	EndGlobalSection
+EndGlobal

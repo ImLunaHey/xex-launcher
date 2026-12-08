@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release_LTCG|Xbox 360">
+      <Configuration>Release_LTCG</Configuration>
+      <Platform>Xbox 360</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{156FB94C-F13E-4BB5-BB44-6F45EB76FAE9}</ProjectGuid>
+    <RootNamespace>xex_dashboard</RootNamespace>
+    <Keyword>Xbox360Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>2010-01</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <OutDir>$(ProjectDir)build\</OutDir>
+    <IntDir>$(ProjectDir)build\obj\</IntDir>
+    <TargetName>xex-dashboard</TargetName>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <StringPooling>true</StringPooling>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <ExceptionHandling>false</ExceptionHandling>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>NDEBUG;_XBOX;LTCG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)..\core;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <SetChecksum>true</SetChecksum>
+      <AdditionalDependencies>xuirunltcg.lib;xuirenderltcg.lib;xaudio2.lib;xmcoreltcg.lib;d3d9ltcg.lib;d3dx9.lib;xgraphics.lib;xapilib.lib;xboxkrnl.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <ImageXex>
+      <ConfigurationFile>$(ProjectDir)AppConfig.xml</ConfigurationFile>
+    </ImageXex>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="..\core\DashboardState.hpp" />
+    <ClInclude Include="..\core\ShowcaseLibrary.hpp" />
+    <ClInclude Include="DesignSpec.hpp" />
+    <ClInclude Include="GodLauncher.hpp" />
+    <ClInclude Include="LibraryScanner.hpp" />
+    <ClInclude Include="ResidentRuntimeLoader.hpp" />
+    <ClInclude Include="Renderer.hpp" />
+    <ClInclude Include="StorageMounts.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\core\DashboardState.cpp" />
+    <ClCompile Include="..\core\ShowcaseLibrary.cpp" />
+    <ClCompile Include="GodLauncher.cpp" />
+    <ClCompile Include="LibraryScanner.cpp" />
+    <ClCompile Include="ResidentRuntimeLoader.cpp" />
+    <ClCompile Include="Renderer.cpp" />
+    <ClCompile Include="StorageMounts.cpp" />
+    <ClCompile Include="XexDashboard.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="AppConfig.xml" />
+    <None Include="dashboard.ini" />
+    <None Include="scanpaths.ini" />
+    <None Include="media\dashboard-background.png" />
+    <None Include="media\dashboard-background.svg" />
+    <None Include="media\halo3-art.png" />
+    <None Include="media\halo3-art.svg" />
+    <None Include="media\hero-ambient.png" />
+    <None Include="media\hero-ambient.svg" />
+    <None Include="media\circle-mask.png" />
+    <None Include="media\circle-mask.svg" />
+    <None Include="media\round-corner-tl.png" />
+    <None Include="media\round-corner-tl.svg" />
+    <None Include="media\round-corner-tr.png" />
+    <None Include="media\round-corner-tr.svg" />
+    <None Include="media\round-corner-bl.png" />
+    <None Include="media\round-corner-bl.svg" />
+    <None Include="media\round-corner-br.png" />
+    <None Include="media\round-corner-br.svg" />
+    <None Include="media\forza-art.png" />
+    <None Include="media\forza-art.svg" />
+    <None Include="media\skate3-art.png" />
+    <None Include="media\skate3-art.svg" />
+    <None Include="media\minecraft-art.png" />
+    <None Include="media\minecraft-art.svg" />
+    <None Include="media\reddead-art.png" />
+    <None Include="media\reddead-art.svg" />
+    <None Include="media\blackops-art.png" />
+    <None Include="media\blackops-art.svg" />
+    <None Include="media\files-art.png" />
+    <None Include="media\files-art.svg" />
+    <None Include="media\system-art.png" />
+    <None Include="media\system-art.svg" />
+    <None Include="media\Inter-Regular.ttf" />
+    <None Include="media\Inter-SemiBold.ttf" />
+    <None Include="media\LICENSE.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>
